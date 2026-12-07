@@ -1,4 +1,6 @@
 // ESP8266 VHF APRS Tracker — rujuk CLAUDE.md
+// Copyright (C) 2026 Ibrahim Kadri (9M2IBR)
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include <Arduino.h>
 #include <SoftwareSerial.h>
 #include <TinyGPSPlus.h>

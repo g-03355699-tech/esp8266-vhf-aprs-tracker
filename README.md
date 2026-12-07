@@ -55,3 +55,9 @@ Dalam VP-Digi, matikan digipeater dan beacon dalaman. UART2 kekal dalam mod KISS
 ```
 g++ -std=gnu++17 -Itest/stub -Isrc test/test_host.cpp src/ax25.cpp src/kiss.cpp src/aprs.cpp -o t && ./t
 ```
+
+## Lesen
+
+Hak cipta (C) 2026 Ibrahim Kadri (9M2IBR).
+
+Program ini perisian bebas: anda boleh mengedar semula dan/atau mengubahnya di bawah terma [GNU General Public License versi 3](LICENSE) atau (mengikut pilihan anda) mana-mana versi kemudian, seperti yang diterbitkan oleh Free Software Foundation. Program ini diedarkan dengan harapan ia berguna, tetapi TANPA SEBARANG JAMINAN.
